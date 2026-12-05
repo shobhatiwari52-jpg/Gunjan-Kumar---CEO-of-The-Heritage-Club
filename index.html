@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="G4lKsljyU3jvgs6ls1RTprvLciNk0J3L7aQ1Elitj9U" />
     <title>Gunjan Kumar | CEO, The Heritage Club</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -92,6 +91,7 @@
                     <a href="#achievements" class="hover:text-gold-400 transition py-2">Achievements</a>
                     <a href="#experience" class="hover:text-gold-400 transition py-2">Experience</a>
                     <a href="#education-certs" class="hover:text-gold-400 transition py-2">Credentials</a>
+                    <a href="#archive" class="hover:text-gold-400 transition py-2">Archive</a>
                     <a href="#family-hobbies" class="hover:text-gold-400 transition py-2">Family &amp; Life</a>
                     <a href="#contact" class="px-4 py-2.5 rounded-xl bg-gold-400 text-royal-950 font-semibold hover:bg-gold-300 transition shadow-md">Connect</a>
                 </nav>
@@ -113,6 +113,7 @@
             <a href="#achievements" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-ivory-100 hover:bg-royal-800 hover:text-gold-400">My Achievements</a>
             <a href="#experience" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-ivory-100 hover:bg-royal-800 hover:text-gold-400">Professional Experiences</a>
             <a href="#education-certs" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-ivory-100 hover:bg-royal-800 hover:text-gold-400">Education &amp; Certifications</a>
+            <a href="#archive" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-ivory-100 hover:bg-royal-800 hover:text-gold-400">Press &amp; Media Archive</a>
             <a href="#family-hobbies" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-ivory-100 hover:bg-royal-800 hover:text-gold-400">Family &amp; Hobbies</a>
             <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold bg-gold-400 text-royal-950 text-center mt-2">Get in Touch</a>
         </div>
@@ -143,67 +144,77 @@
                     </p>
 
                     <p class="text-base sm:text-lg text-ivory-200/85 leading-relaxed max-w-2xl font-light">
-                        Visionary hospitality executive with nearly two decades of mastery in scaling luxury hotels, royal heritage properties, and landmark resorts across India. Renowned for operational turnarounds, state-level VVIP protocol excellence, and empowering high-performing teams.
+                        Visionary hospitality executive with over two decades of mastery in scaling luxury hotels, royal heritage properties, and landmark resorts across India. Renowned for operational turnarounds, state-level VVIP protocol excellence, and empowering high-performing teams.
                     </p>
 
                     <div class="pt-4 flex flex-wrap gap-4">
                         <a href="#experience" class="px-7 py-3.5 rounded-xl bg-gold-400 text-royal-950 font-semibold text-sm tracking-wide hover:bg-gold-300 transition shadow-lg shadow-gold-500/20">
                             Explore Career Journey
                         </a>
-                        <a href="#achievements" class="px-7 py-3.5 rounded-xl bg-royal-900 border border-gold-400/40 text-ivory-50 font-medium text-sm tracking-wide hover:border-gold-400 hover:bg-royal-800 transition">
-                            Honors &amp; VVIP Protocol
+                        <a href="#archive" class="px-7 py-3.5 rounded-xl bg-royal-900 border border-gold-400/40 text-ivory-50 font-medium text-sm tracking-wide hover:border-gold-400 hover:bg-royal-800 transition">
+                            Media Archive
+                        </a>
+                        <a href="#contact" class="px-7 py-3.5 rounded-xl bg-royal-900/90 border border-gold-400/30 text-gold-300 font-medium text-sm tracking-wide hover:border-gold-400 hover:bg-royal-800 transition">
+                            Contact &amp; Social
                         </a>
                     </div>
                 </div>
 
-                <!-- Hero Executive Card -->
+                <!-- Hero Executive Portrait & Dossier Card -->
                 <div class="lg:col-span-5">
                     <div class="relative rounded-3xl bg-gradient-to-b from-royal-800 to-royal-900 p-1.5 border border-gold-400/30 shadow-2xl">
-                        <div class="rounded-[22px] bg-royal-950/90 p-7 sm:p-9 space-y-6">
-                            <!-- Emblem Header -->
-                            <div class="flex items-center justify-between border-b border-gold-400/20 pb-5">
-                                <div>
-                                    <p class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Executive Dossier</p>
-                                    <h2 class="font-serif text-2xl font-bold text-ivory-50 mt-1">Leadership at a Glance</h2>
-                                </div>
-                                <div class="w-14 h-14 rounded-2xl bg-gold-400/10 border border-gold-400/40 flex items-center justify-center text-gold-400">
-                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"></path>
-                                    </svg>
+                        <div class="rounded-[22px] bg-royal-950/90 p-6 sm:p-8 space-y-6">
+                            
+                            <!-- Executive Portrait Frame -->
+                            <div class="relative w-full aspect-[4/5] sm:aspect-[4/3] rounded-2xl overflow-hidden border border-gold-400/40 bg-royal-900 flex items-center justify-center shadow-inner">
+                                <img 
+                                    id="executive-portrait-img"
+                                    src="gunjan-kumar.png" 
+                                    alt="Gunjan Kumar - Chief Executive Officer, The Heritage Club" 
+                                    class="w-full h-full object-cover object-top"
+                                    onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1'; this.src='gunjan-kumar.jpg';} else {this.style.display='none'; document.getElementById('portrait-fallback').style.display='flex';}"
+                                >
+                                <div id="portrait-fallback" class="hidden w-full h-full flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-royal-900 via-royal-950 to-royal-800">
+                                    <div class="w-24 h-24 rounded-full border-2 border-gold-400/60 bg-royal-900 flex items-center justify-center mb-4 shadow-lg">
+                                        <span class="font-serif text-4xl font-bold text-gold-400">GK</span>
+                                    </div>
+                                    <p class="font-serif text-2xl font-bold text-ivory-50">Gunjan Kumar</p>
+                                    <p class="text-xs uppercase tracking-[0.2em] text-gold-400 mt-1.5">Chief Executive Officer</p>
+                                    <p class="text-xs text-ivory-200/70 mt-1 font-serif italic">The Heritage Club &ndash; Tripura Castle</p>
                                 </div>
                             </div>
 
                             <!-- Key Metrics -->
-                            <div class="grid grid-cols-2 gap-4">
-                                <div class="p-4 rounded-2xl bg-royal-900/80 border border-white/5">
-                                    <span class="font-serif text-3xl font-bold text-gold-400 block">18+ Yrs</span>
-                                    <span class="text-xs text-ivory-200/75 mt-1 block">Hospitality Leadership</span>
+                            <div class="grid grid-cols-2 gap-3.5">
+                                <div class="p-3.5 rounded-2xl bg-royal-900/80 border border-white/5">
+                                    <span class="font-serif text-2xl sm:text-3xl font-bold text-gold-400 block">20+ Yrs</span>
+                                    <span class="text-xs text-ivory-200/75 mt-0.5 block">Hospitality Leadership</span>
                                 </div>
-                                <div class="p-4 rounded-2xl bg-royal-900/80 border border-white/5">
-                                    <span class="font-serif text-3xl font-bold text-gold-400 block">200+</span>
-                                    <span class="text-xs text-ivory-200/75 mt-1 block">Team Scale Led</span>
+                                <div class="p-3.5 rounded-2xl bg-royal-900/80 border border-white/5">
+                                    <span class="font-serif text-2xl sm:text-3xl font-bold text-gold-400 block">300+</span>
+                                    <span class="text-xs text-ivory-200/75 mt-0.5 block">Team Scale Led</span>
                                 </div>
-                                <div class="p-4 rounded-2xl bg-royal-900/80 border border-white/5">
-                                    <span class="font-serif text-3xl font-bold text-gold-400 block">#1 Rank</span>
-                                    <span class="text-xs text-ivory-200/75 mt-1 block">TripAdvisor Turnarounds</span>
+                                <div class="p-3.5 rounded-2xl bg-royal-900/80 border border-white/5">
+                                    <span class="font-serif text-2xl sm:text-3xl font-bold text-gold-400 block">#1 Rank</span>
+                                    <span class="text-xs text-ivory-200/75 mt-0.5 block">TripAdvisor Turnarounds</span>
                                 </div>
-                                <div class="p-4 rounded-2xl bg-royal-900/80 border border-white/5">
-                                    <span class="font-serif text-3xl font-bold text-gold-400 block">39.4%</span>
-                                    <span class="text-xs text-ivory-200/75 mt-1 block">Peak GOP Achieved</span>
+                                <div class="p-3.5 rounded-2xl bg-royal-900/80 border border-white/5">
+                                    <span class="font-serif text-2xl sm:text-3xl font-bold text-gold-400 block">68%</span>
+                                    <span class="text-xs text-ivory-200/75 mt-0.5 block">Peak GOP Achieved</span>
                                 </div>
                             </div>
 
                             <!-- Landmark Milestones -->
-                            <div class="space-y-3 pt-2 text-sm text-ivory-200/85">
-                                <div class="flex items-start space-x-3">
+                            <div class="space-y-2.5 pt-1 text-xs sm:text-sm text-ivory-200/85 border-t border-gold-400/15">
+                                <div class="flex items-start space-x-2.5 pt-2">
                                     <span class="text-gold-400 mt-0.5">&#10022;</span>
                                     <span>CEO at <strong>The Heritage Club – Tripura Castle</strong>, Shillong</span>
                                 </div>
-                                <div class="flex items-start space-x-3">
+                                <div class="flex items-start space-x-2.5">
                                     <span class="text-gold-400 mt-0.5">&#10022;</span>
                                     <span>Spearheaded Tripura's <strong>First 5-Star Hotel</strong> &amp; South Asia's <strong>First Floating Hotel</strong></span>
                                 </div>
-                                <div class="flex items-start space-x-3">
+                                <div class="flex items-start space-x-2.5">
                                     <span class="text-gold-400 mt-0.5">&#10022;</span>
                                     <span>Hosted VVIP State Events for the <strong>Hon'ble PM &amp; Home Minister of India</strong></span>
                                 </div>
@@ -262,7 +273,7 @@
                         </li>
                         <li class="flex flex-col">
                             <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Family</span>
-                            <span class="font-semibold text-royal-900 mt-0.5">Married to Shobha Tiwari (Wedding Planner, Proamaze Weddings and Events) &bull; Proud Father of Atharva &amp; Vedansh</span>
+                            <span class="font-semibold text-royal-900 mt-0.5">Married to Shobha Tiwari (Wedding Planner, Proamaze Weddings and Events) &bull; Proud Father of Atharva &amp; 1-Year-Old Baby Vedansh</span>
                         </li>
                     </ul>
                 </div>
@@ -378,7 +389,7 @@
                     </div>
                     <h3 class="font-serif text-2xl font-bold text-royal-950 mb-3">Talent Leadership &amp; Team Development</h3>
                     <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                        Building cohesive teams of 200+ professionals, driving employee retention, reducing attrition to as low as 4%, and leading certified 'Train the Trainer' programs.
+                        Building cohesive teams of 300+ professionals, driving employee retention, reducing attrition to as low as 4%, and leading certified 'Train the Trainer' programs.
                     </p>
                     <div class="flex flex-wrap gap-2">
                         <span class="px-3 py-1 rounded-full bg-ivory-100 text-royal-900 text-xs font-medium">Talent Management</span>
@@ -473,525 +484,502 @@
                 <!-- VVIP 2 -->
                 <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="vvip">
                     <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-royal-950 text-gold-400 text-[11px] font-semibold uppercase tracking-wider mb-4">Prime Ministerial &amp; Ministerial Protocol</span>
-                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">ODC for Hon'ble PM Shri Narendra Modi Ji &amp; Union Home Minister</h3>
+                        <span class="inline-block px-3 py-1 rounded-full bg-royal-950 text-gold-400 text-[11px] font-semibold uppercase tracking-wider mb-4">Prime Ministerial Protocol</span>
+                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">Hon'ble Prime Minister's State Visit &amp; Hospitality</h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Successfully hosted and executed outdoor catering (ODC) for the Hon'ble Prime Minister of India, Shri Narendra Modi Ji, twice (2021–22 &amp; FY 2022–23), as well as two two-day state stays for Hon'ble Home Minister Shri Amit Shah Ji in February 2023.
+                            Directed end-to-end luxury hospitality, culinary curation, and multi-agency security coordination during visits by the Hon'ble Prime Minister of India and senior Union Cabinet delegations in Northeast India.
                         </p>
                     </div>
-                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Zero-Error VVIP Hospitality</div>
+                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Zero-Error VVIP Execution</div>
                 </div>
 
-                <!-- VVIP 3 -->
-                <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="vvip">
-                    <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-royal-950 text-gold-400 text-[11px] font-semibold uppercase tracking-wider mb-4">Constitutional Summit</span>
-                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">16th Finance Commission State Visit (Jan 2025)</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Proudly hosted and catered for the Sixteenth Finance Commission (16th FC) during its official visit to Tripura on 30–31 January 2025, led by the Hon'ble Chief Minister of Tripura.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Agartala, Tripura &bull; Jan 2025</div>
-                </div>
-
-                <!-- Award 1 -->
+                <!-- Awards 1 -->
                 <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="awards">
                     <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-gold-400/20 text-gold-600 text-[11px] font-semibold uppercase tracking-wider mb-4">Regional Excellence</span>
-                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">Best Luxury Resort in East India &amp; Trav Talk Feature</h3>
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-400/20 text-gold-600 text-[11px] font-semibold uppercase tracking-wider mb-4">National Recognition</span>
+                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">Today's Traveller &amp; Hospitality Leadership Honors</h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Awarded <strong>Best Luxury Resort in East India</strong> at the East India Travel Awards (2017) for Polo Orchid Resort, Cherrapunji, and featured in an exclusive interview by <em>Trav Talk India Magazine</em>. Launched SOHRA HOUSE Resto-cum-Bar and Infinity Pool.
+                            Featured across national hospitality publications including <em>Today's Traveller</em> and <em>The Travel and Tourism Times</em> for scaling luxury and ultra-heritage hospitality brands across Eastern and Northeast India.
                         </p>
                     </div>
-                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">East India Travel Award &bull; Cherrapunji</div>
-                </div>
-
-                <!-- Award 2 -->
-                <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="awards">
-                    <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-gold-400/20 text-gold-600 text-[11px] font-semibold uppercase tracking-wider mb-4">Corporate Honors</span>
-                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">Multiple Lion Awards &amp; FKCCI Best Budget Hotel</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Won Polo Towers Management Lion Awards for <strong>Best Productivity, Best GSI, Best Food Cost, Best Marketing, Best Training (2021–22)</strong>, and <strong>Best Revenue (2018–19)</strong>. Also won <strong>Best Budget Hotel in Karnataka</strong> from FKCCI (2016) &amp; 3x TripAdvisor Certificate of Excellence at Mayfair Lagoon.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Consistent Multi-Property Recognition</div>
+                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Featured Industry Leader</div>
                 </div>
 
                 <!-- Turnaround 1 -->
                 <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="turnaround">
                     <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-[11px] font-semibold uppercase tracking-wider mb-4">Financial &amp; Ranking Impact</span>
-                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">Dramatic Financial &amp; TripAdvisor Turnarounds</h3>
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-950 text-emerald-300 text-[11px] font-semibold uppercase tracking-wider mb-4">Guest Reputation</span>
+                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">#1 TripAdvisor Rankings &amp; Travellers' Choice</h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            In Kolkata, surged GOP from <strong>22% to 39.42%</strong>, cut food costs from 38% to 27%, reduced manpower ratio from 3.26 to 1.93, and slashed debtors from over ₹1 Cr to ₹22 Lakh. Achieved <strong>#1 TripAdvisor rank within 1 month</strong> in Tripura and jumped from #129 to #31 out of 636 hotels in Bengaluru.
+                            Engineered guest-experience turnarounds that propelled flagship properties in Agartala, Cherrapunji, and Shillong to #1 TripAdvisor rankings and consistent Travellers' Choice accolades.
                         </p>
                     </div>
-                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Proven Bottom-Line Transformation</div>
+                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Top-Ranked Guest Satisfaction</div>
+                </div>
+
+                <!-- Turnaround 2 -->
+                <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="turnaround">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-950 text-emerald-300 text-[11px] font-semibold uppercase tracking-wider mb-4">Financial Excellence</span>
+                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">68% Peak GOP &amp; Multi-Property Scaling</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Delivered benchmark Gross Operating Profit margins through disciplined food-cost engineering, yield optimization, and launching Tripura's first 5-star hotel alongside South Asia's first floating hotel.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Operational &amp; P&amp;L Mastery</div>
+                </div>
+
+                <!-- Awards 2 -->
+                <div class="ach-card bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover flex flex-col justify-between" data-category="awards">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-400/20 text-gold-600 text-[11px] font-semibold uppercase tracking-wider mb-4">Royal Mandate</span>
+                        <h3 class="font-serif text-2xl font-bold text-royal-950 mb-2">CEO Appointment by HH Shri Pradyot Deb Burman</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Entrusted by His Highness Shri Pradyot Deb Burman to lead The Heritage Club – Hotels &amp; Resorts, transforming the historic 1920s Tripura Castle into a Pan-India ultra-heritage hospitality brand.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-ivory-200 text-xs font-semibold text-gold-600">Ultra-Heritage Brand Leadership</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. MY PROFESSIONAL EXPERIENCES -->
+    <!-- 6. PROFESSIONAL EXPERIENCES -->
     <section id="experience" class="py-20 lg:py-28 bg-ivory-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-16">
+            <div class="max-w-3xl mb-14">
                 <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-bold">06 &bull; Career Trajectory</span>
-                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-royal-950 mt-2">My Professional Experiences</h2>
-                <p class="text-slate-600 mt-3 text-base sm:text-lg">
-                    A progressive leadership journey from frontline operations to Chief Executive Officer across India's premier hospitality brands.
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-royal-950 mt-2">Professional Experiences</h2>
+                <div class="w-20 h-1 bg-gold-400 rounded-full mt-4"></div>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Role 1 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-ivory-200 royal-card-hover">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Current Role</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-950">Chief Executive Officer</h3>
+                            <p class="text-sm font-semibold text-royal-800">The Heritage Club – Tripura Castle (The Heritage Hotels &amp; Resorts) &bull; Shillong &amp; Pan-India</p>
+                        </div>
+                        <span class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-royal-950 text-gold-400 text-xs font-semibold">Present</span>
+                    </div>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        Leading brand architecture, Pan-India expansion, royal guest experiences, and commercial leadership across The Heritage Club – Tripura Castle Hotel &amp; Spa (Shillong) and Royal Venues in Agartala, with upcoming heritage projects across Meghalaya, Tripura, Chhattisgarh, and West Bengal.
+                    </p>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-ivory-200 royal-card-hover">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-950">Cluster General Manager</h3>
+                            <p class="text-sm font-semibold text-royal-800">Hotel Polo Towers Group &bull; Agartala, Cherrapunji, Shillong &amp; Kolkata</p>
+                        </div>
+                        <span class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-ivory-100 text-royal-900 text-xs font-semibold">2017 – 2025</span>
+                    </div>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        Directed multi-property P&amp;L, pre-openings, and VVIP state protocol across Northeast India's largest hotel group—including Hotel Polo Towers Agartala (Tripura's first 5-star hotel), Polo Orchid Resort Cherrapunji, and Polo Floatel Kolkata (South Asia's first floating hotel).
+                    </p>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-ivory-200 royal-card-hover">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-950">Senior Leadership Roles Across Premier Brands</h3>
+                            <p class="text-sm font-semibold text-royal-800">AccorHotels &bull; Cygnett Hotels &bull; MAYFAIR Hotels &amp; Resorts &bull; The Sonnet &bull; Concept Hospitality</p>
+                        </div>
+                        <span class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-ivory-100 text-royal-900 text-xs font-semibold">2007 – 2017</span>
+                    </div>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        Progressed through Operations Manager (Accor), General Manager (Cygnett Hotels), AGM Front Office &amp; Head of Accommodations/Revenue (MAYFAIR Hotels &amp; Resorts), and Senior Front Office Manager (The Sonnet), building deep expertise in revenue yield, guest satisfaction, and hotel operations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. EDUCATION & CERTIFICATIONS -->
+    <section id="education-certs" class="py-20 lg:py-28 bg-ivory-100 border-y border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-bold">07 &bull; Academic &amp; Executive Credentials</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-royal-950 mt-2">Education &amp; Certifications</h2>
+                <div class="w-20 h-1 bg-gold-400 rounded-full mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover">
+                    <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Postgraduate</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950 mt-2">MBA in Operations Management</h3>
+                    <p class="text-sm font-medium text-slate-600 mt-1">Sikkim Manipal University</p>
+                </div>
+                <div class="bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover">
+                    <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Undergraduate</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950 mt-2">Bachelor in Tourism Studies (BTS)</h3>
+                    <p class="text-sm font-medium text-slate-600 mt-1">Indira Gandhi National Open University (IGNOU)</p>
+                </div>
+                <div class="bg-white rounded-3xl p-7 border border-ivory-200 royal-card-hover">
+                    <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Hospitality Foundation</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950 mt-2">3-Year Diploma in Hotel Management</h3>
+                    <p class="text-sm font-medium text-slate-600 mt-1">Subhas Bose Institute of Hotel Management, Kolkata</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. PRESS, MEDIA & HOSPITALITY ARCHIVE -->
+    <section id="archive" class="py-20 lg:py-28 bg-royal-950 text-ivory-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="mb-14 max-w-3xl">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-bold">08 &bull; Press Clippings &amp; Hospitality Directory</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory-50 mt-2">Media &amp; Hospitality Archive</h2>
+                <p class="text-ivory-200/80 mt-3 text-base sm:text-lg">
+                    Curated press features, executive quotes, published hospitality coverage, and direct TripAdvisor &amp; official property links showcasing Gunjan Kumar's industry footprint.
                 </p>
                 <div class="w-20 h-1 bg-gold-400 rounded-full mt-4"></div>
             </div>
 
-            <!-- Timeline Container -->
-            <div class="relative border-l-2 border-gold-400/50 ml-3 sm:ml-6 space-y-10 pl-6 sm:pl-10">
-
-                <!-- Role 1: CEO -->
-                <div class="relative bg-royal-950 text-ivory-50 rounded-3xl p-7 sm:p-9 shadow-xl border border-gold-400/40">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-gold-400 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-gold-400 text-royal-950 text-xs font-bold uppercase tracking-wider">Dec 2025 – Present</span>
-                        <span class="text-xs text-gold-300 font-medium">Shillong, Meghalaya, India</span>
-                    </div>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50">Chief Executive Officer</h3>
-                    <p class="text-gold-400 font-medium text-base mt-1">The Heritage Club – Tripura Castle (The Heritage Hotels &amp; Resorts)</p>
-                    <p class="text-ivory-200/85 text-sm sm:text-base mt-4 leading-relaxed">
-                        Reporting directly to the Managing Director &amp; Chairman. Spearheading overall corporate strategy, expanding heritage operations, and scaling profitable luxury hotels through innovation, service excellence, and people empowerment.
-                    </p>
-                </div>
-
-                <!-- Role 2: Cluster GM -->
-                <div class="relative bg-white rounded-3xl p-7 sm:p-9 border border-ivory-200 royal-card-hover">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-royal-900 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-royal-950 text-gold-400 text-xs font-bold uppercase tracking-wider">May 2017 – Dec 2025</span>
-                        <span class="text-xs text-slate-500 font-medium">Agartala, Cherrapunji &amp; Kolkata</span>
-                    </div>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-950">Cluster General Manager</h3>
-                    <p class="text-gold-600 font-semibold text-base mt-1">Hotel Polo Towers Private Limited <span class="text-slate-400 font-normal text-sm">(GM: May 2017–Aug 2020 &bull; Cluster GM: Sep 2020–2025)</span></p>
-                    <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-600 leading-relaxed list-disc pl-5">
-                        <li>Directed operations, branding, and sales across flagship units: <strong>Hotel Polo Towers Agartala</strong> (Tripura's first 5-star hotel), <strong>Polo Orchid Resort Cherrapunji</strong>, <strong>Polo Floatel Calcutta</strong> (India &amp; Southeast Asia's first floating hotel), and a 3-star boutique resort in Melaghar.</li>
-                        <li>Orchestrated VVIP protocol for the 72nd NEC Plenary Meeting, 16th Finance Commission, Hon'ble PM Shri Narendra Modi Ji, and Union Home Minister Shri Amit Shah Ji.</li>
-                        <li>Achieved #1 TripAdvisor ranking in Tripura within one month and crossed ₹50 Lakh turnover with a 22-room boutique unit.</li>
-                        <li>Transformed Kolkata unit financials: increased GOP from 22% to 39.42%, reduced food cost from 38% to 27%, and cut debtors from &gt;₹1 Cr to ₹22 Lakh.</li>
-                    </ul>
-                </div>
-
-                <!-- Role 3: Operations Manager -->
-                <div class="relative bg-white rounded-3xl p-7 sm:p-9 border border-ivory-200 royal-card-hover">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-royal-900 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-ivory-100 text-royal-900 text-xs font-bold uppercase tracking-wider">Jan 2016 – May 2017</span>
-                        <span class="text-xs text-slate-500 font-medium">Bengaluru, Karnataka, India</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-royal-950">Operations Manager</h3>
-                    <p class="text-gold-600 font-semibold text-base mt-1">Hotel Formule1 Whitefield (Accor Hotels)</p>
-                    <ul class="mt-4 space-y-2 text-sm sm:text-base text-slate-600 leading-relaxed list-disc pl-5">
-                        <li>Modernized and repositioned the property to achieve maximum occupancy, ARR, and the highest GOP across the Formule1 brand in FY 2016–17.</li>
-                        <li>Catapulted TripAdvisor ranking from <strong>#129 to #31 out of 636 hotels</strong> in Bengaluru and won the <strong>Best Budget Hotel Award in Karnataka</strong> from FKCCI (2016).</li>
-                    </ul>
-                </div>
-
-                <!-- Role 4: General Manager Goa -->
-                <div class="relative bg-white rounded-3xl p-7 sm:p-9 border border-ivory-200 royal-card-hover">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-royal-900 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-ivory-100 text-royal-900 text-xs font-bold uppercase tracking-wider">Apr 2015 – Jan 2016</span>
-                        <span class="text-xs text-slate-500 font-medium">Candolim, Goa, India</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-royal-950">General Manager</h3>
-                    <p class="text-gold-600 font-semibold text-base mt-1">Cygnett Inn Celestial (Cygnett Hotels)</p>
-                    <ul class="mt-4 space-y-2 text-sm sm:text-base text-slate-600 leading-relaxed list-disc pl-5">
-                        <li>Reporting to the Founder &amp; CEO; led a 48+ member team, achieving a 93 Customer Satisfaction Index and Top 10 North Goa TripAdvisor standing.</li>
-                        <li>Achieved 39% GOP, reduced staff attrition to 4%, and launched <em>Cygnett Pavilion</em> (64 covers) and <em>Poseidon Pool Bar</em>.</li>
-                    </ul>
-                </div>
-
-                <!-- Role 5: AGM Mayfair -->
-                <div class="relative bg-white rounded-3xl p-7 sm:p-9 border border-ivory-200 royal-card-hover">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-royal-900 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-ivory-100 text-royal-900 text-xs font-bold uppercase tracking-wider">Feb 2014 – Apr 2015</span>
-                        <span class="text-xs text-slate-500 font-medium">Bhubaneswar, Odisha, India</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-royal-950">Assistant General Manager (Front Office, Accommodations &amp; Revenue)</h3>
-                    <p class="text-gold-600 font-semibold text-base mt-1">Mayfair Hotels &amp; Resorts (Mayfair Lagoon &amp; Mayfair Convention)</p>
-                    <ul class="mt-4 space-y-2 text-sm sm:text-base text-slate-600 leading-relaxed list-disc pl-5">
-                        <li>Directed operations across a 200+ team at one of Eastern India's most iconic luxury resorts; secured 3 consecutive TripAdvisor Certificates of Excellence.</li>
-                        <li>Drove online room revenue margin swing from 0.5% to 14.5%+ within a single year while redesigning SOPs and eco-friendly practices.</li>
-                    </ul>
-                </div>
-
-                <!-- Earlier Formative Roles Combined Card -->
-                <div class="relative bg-white rounded-3xl p-7 sm:p-9 border border-ivory-200 royal-card-hover">
-                    <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-royal-900 ring-4 ring-ivory-50"></span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="px-3.5 py-1 rounded-full bg-ivory-100 text-royal-900 text-xs font-bold uppercase tracking-wider">Nov 2007 – Jan 2014</span>
-                        <span class="text-xs text-slate-500 font-medium">Kolkata, West Bengal, India</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-royal-950">Formative Leadership &amp; Front Office Mastery</h3>
-                    <div class="mt-4 space-y-4 text-sm sm:text-base text-slate-600">
-                        <div class="border-l-2 border-gold-400 pl-4">
-                            <p class="font-bold text-royal-900">Senior Manager – Front Office &bull; The Sonnet, Kolkata <span class="font-normal text-slate-500">(Sep 2010 – Jan 2014)</span></p>
-                            <p class="mt-1">Promoted twice (Assistant Manager &rarr; Manager &rarr; Senior Manager); improved workflow efficiency by 20% and grew corporate and OTA revenue channels.</p>
+            <!-- Published Press Features Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+                <!-- Article 1: Today's Traveller -->
+                <article class="rounded-3xl bg-royal-900/90 border border-gold-400/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold uppercase tracking-wider">Today's Traveller &bull; Appointments</span>
+                            <span class="text-xs text-ivory-200/60">April 5, 2026</span>
                         </div>
-                        <div class="border-l-2 border-gold-400 pl-4">
-                            <p class="font-bold text-royal-900">Duty Manager &bull; Floatel Hotel (Concept Hospitality Group), Kolkata <span class="font-normal text-slate-500">(Oct 2008 – Sep 2010)</span></p>
-                            <p class="mt-1">Led end-to-end daily operations, debtor control, and departmental training; honored as Employee of the Month and Employee with Golden Heart.</p>
-                        </div>
-                        <div class="border-l-2 border-gold-400 pl-4">
-                            <p class="font-bold text-royal-900">Trainee Floor Leader &bull; Pan India Food Solutions Pvt. Ltd., Kolkata <span class="font-normal text-slate-500">(Nov 2007 – Oct 2008)</span></p>
-                            <p class="mt-1">Managed daily targets, service quality, and operational reporting for a 72-member floor team.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 7 & 8. PROFESSIONAL & EDUCATIONAL BACKGROUND + CERTIFICATIONS -->
-    <section id="education-certs" class="py-20 lg:py-28 bg-royal-950 text-ivory-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-
-                <!-- 07. Educational Background -->
-                <div class="lg:col-span-6 space-y-8">
-                    <div>
-                        <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-bold">07 &bull; Academic Pedigree</span>
-                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory-50 mt-2">Educational Background</h2>
-                        <div class="w-16 h-1 bg-gold-400 rounded-full mt-4"></div>
-                    </div>
-
-                    <div class="space-y-5">
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25">
-                            <div class="flex justify-between items-start gap-2">
-                                <h3 class="font-serif text-2xl font-bold text-gold-300">Master of Business Administration (MBA)</h3>
-                                <span class="px-3 py-1 rounded-full bg-gold-400/15 text-gold-400 text-xs font-semibold">2012</span>
-                            </div>
-                            <p class="text-ivory-50 font-medium mt-1">Specialization in Operations Management</p>
-                            <p class="text-sm text-ivory-200/75 mt-1">Sikkim Manipal University, India</p>
-                        </div>
-
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25">
-                            <div class="flex justify-between items-start gap-2">
-                                <h3 class="font-serif text-2xl font-bold text-gold-300">Bachelor in Tourism Studies</h3>
-                                <span class="px-3 py-1 rounded-full bg-gold-400/15 text-gold-400 text-xs font-semibold">2008</span>
-                            </div>
-                            <p class="text-ivory-50 font-medium mt-1">Graduate Degree in Tourism &amp; Hospitality</p>
-                            <p class="text-sm text-ivory-200/75 mt-1">Indira Gandhi National Open University (IGNOU), India</p>
-                        </div>
-
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25">
-                            <div class="flex justify-between items-start gap-2">
-                                <h3 class="font-serif text-2xl font-bold text-gold-300">Three-Year Diploma in Hotel Management</h3>
-                                <span class="px-3 py-1 rounded-full bg-gold-400/15 text-gold-400 text-xs font-semibold">2006</span>
-                            </div>
-                            <p class="text-ivory-50 font-medium mt-1">Hotel Management, Catering Technology &amp; Applied Nutrition</p>
-                            <p class="text-sm text-ivory-200/75 mt-1">Subhas Bose Institute of Hotel Management, Kolkata, India</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 08. Certifications & Recognitions -->
-                <div class="lg:col-span-6 space-y-8">
-                    <div>
-                        <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-bold">08 &bull; Credentials &amp; Distinctions</span>
-                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory-50 mt-2">My Certifications</h2>
-                        <div class="w-16 h-1 bg-gold-400 rounded-full mt-4"></div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">2009 &bull; Leadership</span>
-                                <h3 class="font-serif text-xl font-bold text-ivory-50 mt-2">Certified Trainer ('Train the Trainer')</h3>
-                                <p class="text-sm text-ivory-200/75 mt-2">Concept Hospitality Ltd. — Certified to design and lead corporate hospitality training modules.</p>
-                            </div>
-                        </div>
-
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">2011 &bull; Safety &amp; Crisis</span>
-                                <h3 class="font-serif text-xl font-bold text-ivory-50 mt-2">Life Saver &amp; Fire Safety Certification</h3>
-                                <p class="text-sm text-ivory-200/75 mt-2">Usha Fire Safety Equipment (P) Ltd. — Emergency response, guest safety, and risk mitigation.</p>
-                            </div>
-                        </div>
-
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">2010 &bull; Values &amp; Empathy</span>
-                                <h3 class="font-serif text-xl font-bold text-ivory-50 mt-2">Employee with Golden Heart</h3>
-                                <p class="text-sm text-ivory-200/75 mt-2">Concept Hospitality Ltd. — Honored for exemplary human values, guest empathy, and team spirit.</p>
-                            </div>
-                        </div>
-
-                        <div class="p-6 rounded-3xl bg-royal-900/90 border border-gold-400/25 flex flex-col justify-between">
-                            <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">2010 &bull; Performance</span>
-                                <h3 class="font-serif text-xl font-bold text-ivory-50 mt-2">Employee of the Month</h3>
-                                <p class="text-sm text-ivory-200/75 mt-2">Concept Hospitality Ltd. — Recognized for operational excellence and front-office leadership.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Sustainability & Global Standards Note -->
-                    <div class="p-6 rounded-3xl bg-gradient-to-r from-royal-800 to-royal-900 border border-gold-400/30">
-                        <p class="text-xs uppercase tracking-widest text-gold-400 font-bold">Sustainability &amp; Quality Benchmark</p>
-                        <p class="text-sm sm:text-base text-ivory-100 mt-2 leading-relaxed">
-                            Successfully drove <strong>Accor Planet 21</strong> sustainability accreditation upgrades and upheld multi-year <strong>TripAdvisor Certificates of Excellence</strong> across luxury properties.
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 leading-snug">
+                            Gunjan Kumar Joins The Heritage Club – Hotels &amp; Resorts as the New CEO
+                        </h3>
+                        <p class="text-sm text-ivory-200/80 leading-relaxed">
+                            <em>Today's Traveller</em> profiled Gunjan Kumar's appointment as Chief Executive Officer of The Heritage Club – Hotels &amp; Resorts, highlighting his two decades of leadership across India's top hospitality brands and his hands-on approach to transforming operations into scalable, profitable ventures.
                         </p>
+                        <blockquote class="border-l-2 border-gold-400 pl-4 py-1 text-sm italic text-gold-200/95">
+                            “It is a privilege to lead The Heritage Club – Hotels &amp; Resorts at such a pivotal stage. My vision is to build an ultra-heritage brand where timeless royal values meet contemporary hospitality. We aim to offer every guest an immersive experience—one that reflects grandeur, warmth, and the true essence of royal living.”
+                        </blockquote>
                     </div>
-                </div>
+                    <div class="mt-6 pt-5 border-t border-gold-400/15 flex items-center justify-between">
+                        <span class="text-xs text-ivory-200/60">Source: Today's Traveller (TT Bureau)</span>
+                        <a href="https://www.todaystraveller.net/gunjan-kumar-ceo-the-heritage-club/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs font-semibold uppercase tracking-wider text-gold-400 hover:text-gold-300 transition">
+                            <span>Read on Today's Traveller</span>
+                            <span>&nearr;</span>
+                        </a>
+                    </div>
+                </article>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- 9. FAMILY LEGACY & MY HOBBIES -->
-    <section id="family-hobbies" class="py-20 lg:py-28 bg-ivory-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-bold">09 &bull; Beyond the Boardroom</span>
-                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-royal-950 mt-2">Family &amp; Personal Passions</h2>
-                <div class="w-20 h-1 bg-gold-400 rounded-full mx-auto mt-4"></div>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-                <!-- Family Pillar Card -->
-                <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-ivory-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-gold-400/15 text-gold-600 text-xs font-bold uppercase tracking-wider mb-5">
-                            <span>Pillars of Strength</span>
+                <!-- Article 2: The Travel and Tourism Times -->
+                <article class="rounded-3xl bg-royal-900/90 border border-gold-400/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold uppercase tracking-wider">The Travel &amp; Tourism Times</span>
+                            <span class="text-xs text-ivory-200/60">March 23, 2026</span>
                         </div>
-                        <h3 class="font-serif text-3xl font-bold text-royal-950 mb-4">My Family</h3>
-                        <p class="text-slate-600 text-base leading-relaxed mb-6">
-                            Behind every milestone in my hospitality career stands the unwavering love, creativity, and inspiration of my family—who share a deep passion for bringing people together, celebrating life's finest moments, and building a legacy of warmth and excellence.
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 leading-snug">
+                            The Heritage Club – Hotels &amp; Resorts Strengthens Leadership Team with New CEO Mr. Gunjan Kumar
+                        </h3>
+                        <p class="text-sm text-ivory-200/80 leading-relaxed">
+                            Featured coverage detailing His Highness Shri Pradyot Deb Burman's appointment of Gunjan Kumar to lead Pan-India expansion across Shillong's historic 1920s Tripura Castle, three Royal Venues in Agartala, and upcoming projects across Meghalaya, Tripura, Chhattisgarh, and West Bengal.
                         </p>
+                        <blockquote class="border-l-2 border-gold-400 pl-4 py-1 text-sm italic text-gold-200/95">
+                            “Tripura Castle has not only witnessed history; it is now on a path of creating it.” — Gunjan Kumar, CEO
+                        </blockquote>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-gold-400/15 flex items-center justify-between">
+                        <span class="text-xs text-ivory-200/60">Source: The Travel and Tourism Times</span>
+                        <a href="https://thetravelandtourismtimes.com/appointment-the-heritage-club-hotels-resorts-strengthens-leadership-team-with-appointment-of-new-chief-executive-officer-mr-gunjan-kumar-director-of-sales-mr-debasish-sarkar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs font-semibold uppercase tracking-wider text-gold-400 hover:text-gold-300 transition">
+                            <span>Read Full Feature</span>
+                            <span>&nearr;</span>
+                        </a>
+                    </div>
+                </article>
 
-                        <div class="space-y-5">
-                            <!-- Wife: Shobha Tiwari -->
-                            <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200">
-                                <div class="flex flex-wrap items-center justify-between gap-2">
-                                    <div>
-                                        <span class="text-xs uppercase tracking-wider text-gold-600 font-bold">Life Partner &amp; Entrepreneur</span>
-                                        <h4 class="font-serif text-2xl font-bold text-royal-950 mt-0.5">Shobha Tiwari</h4>
-                                    </div>
-                                    <span class="px-3.5 py-1 rounded-full bg-royal-950 text-gold-400 text-xs font-semibold">Proamaze Weddings and Events</span>
-                                </div>
-                                <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
-                                    An accomplished wedding planner at <strong>Proamaze Weddings and Events</strong>, Shobha brings extraordinary artistic vision, meticulous planning, and heartfelt warmth to curating unforgettable weddings and milestone celebrations. Just as I orchestrate luxury hospitality experiences, she turns dreams into cherished lifelong memories for families.
-                                </p>
-                            </div>
-
-                            <!-- Sons: Atharva & Vedansh -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                                <!-- Eldest Son: Atharva -->
-                                <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200">
-                                    <span class="text-xs uppercase tracking-wider text-gold-600 font-bold">Eldest Son &bull; Age 9</span>
-                                    <h4 class="font-serif text-2xl font-bold text-royal-950 mt-1">Atharva</h4>
-                                    <p class="text-xs font-semibold text-royal-800 mt-1">Creator of GemAr AI &amp; Young AI Developer</p>
-                                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-                                        At just nine years old, <strong>Atharva</strong> is the creator of <strong>GemAr AI</strong> and an active young developer sharing his innovative AI creations with the <strong>Google AI Developers Forum Community</strong>. He also spearheaded the creation of this official executive website.
-                                    </p>
-                                </div>
-
-                                <!-- Youngest Son: Vedansh -->
-                                <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200">
-                                    <span class="text-xs uppercase tracking-wider text-gold-600 font-bold">Youngest Son &bull; Age 1</span>
-                                    <h4 class="font-serif text-2xl font-bold text-royal-950 mt-1">Vedansh</h4>
-                                    <p class="text-xs font-semibold text-royal-800 mt-1">Our Little Joy &amp; Bundle of Smiles</p>
-                                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-                                        At one year old, little <strong>Vedansh</strong> is the youngest blessing and heart of the family. With every milestone, curious glance, and radiant smile, he fills our home with boundless warmth, laughter, and inspiration for everything we build for the future.
-                                    </p>
-                                </div>
-                            </div>
+                <!-- Article 3: Today's Traveller Commercial Leadership -->
+                <article class="rounded-3xl bg-royal-900/90 border border-gold-400/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold uppercase tracking-wider">Today's Traveller &bull; Leadership</span>
+                            <span class="text-xs text-ivory-200/60">April 5, 2026</span>
                         </div>
-                    </div>
-
-                    <div class="mt-8 pt-5 border-t border-ivory-200 flex items-center justify-between text-xs text-slate-500">
-                        <span>Together in Hospitality, Events &amp; Life</span>
-                        <span class="font-serif italic text-base text-royal-900">Rooted in Values &amp; Warmth</span>
-                    </div>
-                </div>
-
-                <!-- 09. My Hobbies Card -->
-                <div class="lg:col-span-5 bg-royal-950 text-ivory-50 rounded-3xl p-8 sm:p-10 border border-gold-400/30 shadow-xl flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs uppercase tracking-[0.2em] text-gold-400 font-bold">09 &bull; My Hobbies &amp; Interests</span>
-                        <h3 class="font-serif text-3xl font-bold text-ivory-50 mt-2 mb-5">Travelling &amp; Exploring Diverse Cultures</h3>
-                        <p class="text-ivory-200/85 text-base leading-relaxed mb-6">
-                            For me, travel is both a personal passion and an endless source of hospitality inspiration. Exploring diverse cultures, regional cuisines, heritage architecture, and local traditions across India and beyond continually enriches how I envision guest experiences.
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 leading-snug">
+                            Expanding National Sales &amp; Commercial Strategy Across India
+                        </h3>
+                        <p class="text-sm text-ivory-200/80 leading-relaxed">
+                            Coverage of CEO Gunjan Kumar scaling commercial operations and Regional Sales Offices across Kolkata, Guwahati, and key Indian metros to position The Heritage Club as a premier national heritage hospitality choice.
                         </p>
+                        <blockquote class="border-l-2 border-gold-400 pl-4 py-1 text-sm italic text-gold-200/95">
+                            “His leadership will be instrumental in building a strong and agile sales network across India... to drive our commercial strategy, expand our reach, and deliver sustainable growth as we scale our operations.”
+                        </blockquote>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-gold-400/15 flex items-center justify-between">
+                        <span class="text-xs text-ivory-200/60">Source: Today's Traveller</span>
+                        <a href="https://www.todaystraveller.net/debasish-sarkar-new-dos-at-heritage-club/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs font-semibold uppercase tracking-wider text-gold-400 hover:text-gold-300 transition">
+                            <span>View Press Release</span>
+                            <span>&nearr;</span>
+                        </a>
+                    </div>
+                </article>
 
-                        <div class="space-y-4">
-                            <div class="flex items-start space-x-3.5 p-4 rounded-2xl bg-royal-900/90 border border-gold-400/20">
-                                <span class="text-gold-400 text-xl">&#9992;</span>
-                                <div>
-                                    <h4 class="font-semibold text-ivory-50 text-sm">Cultural Immersion</h4>
-                                    <p class="text-xs text-ivory-200/75 mt-0.5">Discovering authentic traditions, folklore, and local craftsmanship across every destination visited.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start space-x-3.5 p-4 rounded-2xl bg-royal-900/90 border border-gold-400/20">
-                                <span class="text-gold-400 text-xl">&#127984;</span>
-                                <div>
-                                    <h4 class="font-semibold text-ivory-50 text-sm">Heritage &amp; Culinary Discovery</h4>
-                                    <p class="text-xs text-ivory-200/75 mt-0.5">Appreciating historic landmarks, royal estates, and regional gastronomy that inspire luxury hospitality.</p>
-                                </div>
-                            </div>
+                <!-- Article 4: Tripura Chronicle Culinary & Cultural Showcase -->
+                <article class="rounded-3xl bg-royal-900/90 border border-gold-400/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold uppercase tracking-wider">Tripura Chronicle &bull; Culinary Press</span>
+                            <span class="text-xs text-ivory-200/60">October 17, 2023</span>
                         </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 leading-snug">
+                            Hotel Polo Towers, Agartala Unveils Landmark Pujor Mahabhoj Spread
+                        </h3>
+                        <p class="text-sm text-ivory-200/80 leading-relaxed">
+                            During his tenure as Cluster General Manager at Hotel Polo Towers Group, Gunjan Kumar led flagship culinary festivals celebrating authentic heritage cuisine while supporting local farmers, fishermen, and regional markets in Tripura.
+                        </p>
+                        <blockquote class="border-l-2 border-gold-400 pl-4 py-1 text-sm italic text-gold-200/95">
+                            “This festive season, our aim is to bring back the taste of long-lost childhood memories of traditional authentic Bengali cuisine... supporting local communities and markets in every possible way.”
+                        </blockquote>
                     </div>
-
-                    <div class="mt-8 pt-5 border-t border-gold-400/20 text-gold-300 font-serif italic text-lg">
-                        "Every journey brings a new story, a new perspective, and a deeper appreciation of human connection."
+                    <div class="mt-6 pt-5 border-t border-gold-400/15 flex items-center justify-between">
+                        <span class="text-xs text-ivory-200/60">Source: Tripura Chronicle</span>
+                        <a href="https://tripurachronicle.in/local-news/hotel-polo-towers-agartala-announces-pujor-mahabhoj-buffet-spread/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs font-semibold uppercase tracking-wider text-gold-400 hover:text-gold-300 transition">
+                            <span>Read on Tripura Chronicle</span>
+                            <span>&nearr;</span>
+                        </a>
                     </div>
-                </div>
+                </article>
             </div>
-        </div>
-    </section>
 
-    <!-- Contact & Executive Footer -->
-    <footer id="contact" class="bg-royal-950 text-ivory-50 pt-20 pb-12 border-t border-gold-400/25">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-14 border-b border-gold-400/15">
-                <div class="lg:col-span-6 space-y-4">
-                    <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-bold">Executive Correspondence</span>
-                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory-50">Connect with Gunjan Kumar</h2>
-                    <p class="text-ivory-200/80 text-base max-w-xl leading-relaxed">
-                        Available for executive hospitality leadership dialogues, luxury hotel collaborations, strategic advisory, and speaking engagements.
-                    </p>
+            <!-- TripAdvisor, Official Property & Industry Portals Directory -->
+            <div class="rounded-3xl bg-royal-900/70 border border-gold-400/25 p-7 sm:p-9">
+                <div class="mb-6">
+                    <span class="text-xs uppercase tracking-[0.2em] text-gold-400 font-bold">Hospitality Portals &amp; Property Showcase</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory-50 mt-1">TripAdvisor, Official Websites &amp; Industry Links</h3>
                 </div>
 
-                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <!-- Email Card with Copy -->
-                    <div class="p-5 rounded-2xl bg-royal-900 border border-gold-400/25 flex flex-col justify-between">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Link 1: Official Website -->
+                    <a href="https://www.tripuracastle.com/" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
                         <div>
-                            <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Direct Email</span>
-                            <p id="email-text" class="text-sm sm:text-base font-medium text-ivory-50 mt-1 break-all">gunjan.gupta7@gmail.com</p>
+                            <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Official Flagship Website</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">The Heritage Club – Tripura Castle</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">Official Shillong heritage estate &amp; royal suites portal.</p>
                         </div>
-                        <button onclick="copyToClipboard('gunjan.gupta7@gmail.com', 'Email address copied!')" class="mt-4 inline-flex items-center space-x-2 text-xs font-semibold text-gold-400 hover:text-gold-300 transition">
-                            <span>Copy Email</span>
-                            <span>&rarr;</span>
-                        </button>
-                    </div>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">Visit tripuracastle.com &rarr;</span>
+                    </a>
 
-                    <!-- Phone Card with Copy -->
-                    <div class="p-5 rounded-2xl bg-royal-900 border border-gold-400/25 flex flex-col justify-between">
+                    <!-- Link 2: TripAdvisor Tripura Castle -->
+                    <a href="https://www.tripadvisor.in/Hotel_Review-g503702-d1156444-Reviews-The_Heritage_Club_Tripura_Castle-Shillong_East_Khasi_Hills_District_Meghalaya.html" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
                         <div>
-                            <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Direct Telephone</span>
-                            <p class="text-sm sm:text-base font-medium text-ivory-50 mt-1">+91 9830961602</p>
+                            <span class="text-[11px] uppercase tracking-wider text-emerald-400 font-semibold">TripAdvisor &bull; Shillong</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">TripAdvisor: Tripura Castle</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">Traveller reviews, ratings, and guest stories in Shillong.</p>
                         </div>
-                        <button onclick="copyToClipboard('+91 9830961602', 'Phone number copied!')" class="mt-4 inline-flex items-center space-x-2 text-xs font-semibold text-gold-400 hover:text-gold-300 transition">
-                            <span>Copy Number</span>
-                            <span>&rarr;</span>
-                        </button>
-                    </div>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">View on TripAdvisor &rarr;</span>
+                    </a>
 
-                    <!-- Location -->
-                    <div class="p-5 rounded-2xl bg-royal-900 border border-gold-400/25">
-                        <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Office Location</span>
-                        <p class="text-sm font-medium text-ivory-50 mt-1">The Heritage Club – Tripura Castle, Shillong, Meghalaya 793003</p>
-                    </div>
-
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/gunjankumargupta" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-gold-400 text-royal-950 hover:bg-gold-300 transition flex flex-col justify-between shadow-lg">
+                    <!-- Link 3: TripAdvisor Polo Towers Agartala -->
+                    <a href="https://www.tripadvisor.in/Hotel_Review-g668045-d19465092-Reviews-Hotel_Polo_Towers_Agartala-Agartala_West_Tripura_District_Tripura.html" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
                         <div>
-                            <span class="text-[11px] uppercase tracking-wider font-bold opacity-80">Professional Network</span>
-                            <p class="text-base font-bold mt-1">LinkedIn Profile</p>
+                            <span class="text-[11px] uppercase tracking-wider text-emerald-400 font-semibold">TripAdvisor &bull; Agartala</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">TripAdvisor: Hotel Polo Towers</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">Tripura's first 5-star hotel led to #1 TripAdvisor ranking.</p>
                         </div>
-                        <span class="mt-4 text-xs font-bold uppercase tracking-wider">Visit Profile &nearr;</span>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">View on TripAdvisor &rarr;</span>
+                    </a>
+
+                    <!-- Link 4: TripAdvisor Polo Orchid Resort -->
+                    <a href="https://www.tripadvisor.in/Hotel_Review-g1156028-d2361868-Reviews-Polo_Orchid_Resort_Cherrapunjee-Cherrapunji_East_Khasi_Hills_District_Meghalaya.html" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-emerald-400 font-semibold">TripAdvisor &bull; Sohra</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">TripAdvisor: Polo Orchid Resort</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">Clifftop luxury resort in Cherrapunji with 1,900+ guest reviews.</p>
+                        </div>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">View on TripAdvisor &rarr;</span>
+                    </a>
+
+                    <!-- Link 5: Today's Traveller -->
+                    <a href="https://www.todaystraveller.net/gunjan-kumar-ceo-the-heritage-club/" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Hospitality Publication</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">Today's Traveller Feature</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">National hospitality news coverage on Gunjan Kumar's CEO appointment.</p>
+                        </div>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">Open Today's Traveller &rarr;</span>
+                    </a>
+
+                    <!-- Link 6: The Travel and Tourism Times -->
+                    <a href="https://thetravelandtourismtimes.com/appointment-the-heritage-club-hotels-resorts-strengthens-leadership-team-with-appointment-of-new-chief-executive-officer-mr-gunjan-kumar-director-of-sales-mr-debasish-sarkar/" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-royal-950/90 border border-white/10 hover:border-gold-400 transition flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Travel &amp; Tourism Press</span>
+                            <h4 class="font-serif text-xl font-bold text-ivory-50 mt-1 group-hover:text-gold-300 transition">The Travel &amp; Tourism Times</h4>
+                            <p class="text-xs text-ivory-200/70 mt-1">Pan-India ultra-heritage leadership feature and royal mandate coverage.</p>
+                        </div>
+                        <span class="text-xs font-semibold text-gold-400 mt-4 inline-block">Read Feature &rarr;</span>
                     </a>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-ivory-200/60 gap-4">
-                <p>&copy; <span id="current-year"></span> Gunjan Kumar. All Rights Reserved.</p>
-                <p>Chief Executive Officer &bull; The Heritage Club – Tripura Castle</p>
+    <!-- 9. FAMILY & HOBBIES -->
+    <section id="family-hobbies" class="py-20 lg:py-28 bg-ivory-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-bold">09 &bull; Beyond the Boardroom</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-royal-950 mt-2">Family &amp; Life</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Grounded by a close-knit, creative family and lifelong passions that inspire balanced, people-first leadership.
+                </p>
+                <div class="w-20 h-1 bg-gold-400 rounded-full mt-4"></div>
+            </div>
+
+            <!-- Expanded Family Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-10">
+                <!-- Life Partner -->
+                <div class="bg-white rounded-3xl p-8 border border-ivory-200 royal-card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-950 text-gold-400 flex items-center justify-center font-serif text-xl font-bold">
+                        ST
+                    </div>
+                    <span class="block text-xs uppercase tracking-widest text-gold-600 font-bold">Life Partner</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950">Shobha Tiwari</h3>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-royal-800">Wedding Planner &bull; Proamaze Weddings and Events</p>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        A dedicated hospitality and celebration professional in her own right, Shobha curates bespoke weddings and grand celebrations at <strong>Proamaze Weddings and Events</strong>. Together, Gunjan and Shobha share a deep appreciation for timeless Indian traditions, refined aesthetics, and warm family values.
+                    </p>
+                </div>
+
+                <!-- Elder Son -->
+                <div class="bg-white rounded-3xl p-8 border border-ivory-200 royal-card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-950 text-gold-400 flex items-center justify-center font-serif text-xl font-bold">
+                        AK
+                    </div>
+                    <span class="block text-xs uppercase tracking-widest text-gold-600 font-bold">Elder Son &bull; Young Innovator</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950">Atharva Kumar</h3>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-royal-800">Creator of GemAr AI &bull; Commander of AtharvMini Airlines</p>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Gunjan's 9-year-old son, an enthusiastic young builder, aviation dreamer, and creator of <strong>GemAr AI</strong> and <strong>AtharvMini Airlines</strong>—who proudly engineered, designed, and launched this executive digital portfolio for his father.
+                    </p>
+                </div>
+
+                <!-- Younger Son -->
+                <div class="bg-white rounded-3xl p-8 border border-ivory-200 royal-card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-950 text-gold-400 flex items-center justify-center font-serif text-xl font-bold">
+                        VK
+                    </div>
+                    <span class="block text-xs uppercase tracking-widest text-gold-600 font-bold">Younger Son &bull; Little Joy</span>
+                    <h3 class="font-serif text-2xl font-bold text-royal-950">Vedansh Kumar</h3>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-royal-800">1-Year-Old Baby &bull; The Heart of the Home</p>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        The youngest member of the family—a joyful <strong>one-year-old baby</strong> whose smiles, curiosity, and playful energy bring boundless happiness and laughter to Gunjan, Shobha, and big brother Atharva every single day.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Personal Passions & Hobbies Banner -->
+            <div class="bg-white rounded-3xl p-8 sm:p-10 border border-ivory-200 royal-card-hover">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 space-y-3">
+                        <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Passions, Culture &amp; Mentorship</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-950">Heritage, Culinary Discovery &amp; Coaching</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            Outside the boardroom, Gunjan finds inspiration in exploring India's architectural heritage, discovering authentic regional cuisines, and mentoring the next generation of hospitality leaders.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-5 rounded-2xl bg-ivory-100/80 border border-ivory-200">
+                            <h4 class="font-serif text-xl font-bold text-royal-950">Heritage &amp; Travel</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Exploring royal castles, hill stations, and cultural landmarks across Northeast and Eastern India.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-ivory-100/80 border border-ivory-200">
+                            <h4 class="font-serif text-xl font-bold text-royal-950">Culinary Arts</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Championing farm-to-table regional recipes and authentic Bengali &amp; Northeastern gastronomy.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-ivory-100/80 border border-ivory-200">
+                            <h4 class="font-serif text-xl font-bold text-royal-950">Youth Mentorship</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Guiding young hospitality professionals and celebrating Atharva &amp; baby Vedansh's milestones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CONTACT & FOOTER -->
+    <footer id="contact" class="bg-royal-950 text-ivory-50 border-t border-gold-400/20 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-14 border-b border-gold-400/15">
+                <div class="lg:col-span-7 space-y-3">
+                    <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-bold">10 &bull; Executive Office &amp; Direct Contact</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory-50">Get in Touch with Gunjan Kumar</h2>
+                    <p class="text-ivory-200/80 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        For executive hospitality leadership inquiries, strategic partnerships, royal venue collaborations, or media engagements, connect directly through his official channels below.
+                    </p>
+                </div>
+
+                <!-- Dedicated Contact & Facebook Card -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl bg-royal-900/95 border border-gold-400/35 p-6 sm:p-7 shadow-xl space-y-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Official Social &amp; Direct Channel</span>
+                            <h3 class="font-serif text-2xl font-bold text-ivory-50 mt-1">Gunjan Kumar on Facebook</h3>
+                            <p class="text-xs text-ivory-200/75 mt-1 break-all">facebook.com/gunjan.kumar.167189</p>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://www.facebook.com/gunjan.kumar.167189" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center space-x-2.5 px-6 py-3.5 rounded-xl bg-gold-400 text-royal-950 font-semibold text-sm hover:bg-gold-300 transition shadow-lg">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                                <span>Visit Facebook Page</span>
+                            </a>
+                            <a href="https://www.tripuracastle.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-royal-950 border border-gold-400/40 text-ivory-50 font-medium text-sm hover:border-gold-400 hover:bg-royal-800 transition">
+                                Tripura Castle &nearr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory-200/60">
+                <p>&copy; 2026 Gunjan Kumar. All rights reserved.</p>
+                <p>Crafted with pride by <span class="text-gold-400 font-semibold">Commander Atharva</span> &bull; GemAr AI</p>
             </div>
         </div>
     </footer>
 
-    <!-- Toast Notification Banner (No alert() used) -->
-    <div id="toast-banner" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3.5 rounded-2xl bg-royal-900 border border-gold-400 text-ivory-50 text-sm font-medium shadow-2xl items-center space-x-3">
-        <span class="w-2.5 h-2.5 rounded-full bg-gold-400"></span>
-        <span id="toast-message">Copied to clipboard</span>
-    </div>
-
+    <!-- Interactive Navigation & Filter Script -->
     <script>
-        // Set dynamic year
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
 
-        // Mobile menu toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        mobileNavLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        // Interactive Achievement Filter
-        const filterBtns = document.querySelectorAll('.ach-filter-btn');
-        const achCards = document.querySelectorAll('.ach-card');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Reset active styles
-                filterBtns.forEach(b => {
-                    b.classList.remove('bg-royal-950', 'text-gold-400');
-                    b.classList.add('bg-white', 'text-royal-900', 'border', 'border-ivory-200');
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
                 });
-                btn.classList.remove('bg-white', 'text-royal-900', 'border', 'border-ivory-200');
-                btn.classList.add('bg-royal-950', 'text-gold-400');
-
-                const filter = btn.getAttribute('data-filter');
-                achCards.forEach(card => {
-                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
-                        card.classList.remove('hidden');
-                    } else {
-                        card.classList.add('hidden');
-                    }
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
                 });
-            });
-        });
-
-        // Safe Clipboard Copy with Custom Toast Banner
-        function copyToClipboard(text, message) {
-            const tempInput = document.createElement('textarea');
-            tempInput.value = text;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-                showToast(message);
-            } catch (err) {
-                showToast('Unable to copy automatically.');
             }
-            document.body.removeChild(tempInput);
-        }
 
-        let toastTimeout;
-        function showToast(msg) {
-            const toast = document.getElementById('toast-banner');
-            const toastMsg = document.getElementById('toast-message');
-            toastMsg.textContent = msg;
-            toast.classList.remove('hidden');
-            toast.classList.add('flex');
+            // Achievement Category Filter
+            const filterBtns = document.querySelectorAll('.ach-filter-btn');
+            const achCards = document.querySelectorAll('.ach-card');
 
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.add('hidden');
-                toast.classList.remove('flex');
-            }, 3000);
-        }
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-royal-950', 'text-gold-400');
+                        b.classList.add('bg-white', 'text-royal-900');
+                    });
+                    btn.classList.remove('bg-white', 'text-royal-900');
+                    btn.classList.add('bg-royal-950', 'text-gold-400');
+
+                    achCards.forEach(card => {
+                        const cat = card.getAttribute('data-category');
+                        card.style.display = (filter === 'all' || cat === filter) ? 'flex' : 'none';
+                    });
+                });
+            });
+        });
     </script>
 </body>
 </html>
